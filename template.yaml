@@ -8,8 +8,8 @@ metadata:
   displayName: MariaDB
   description: |
     Relational database, community fork of MySQL and compatible with MySQL
-    clients. Single instance with persistence on a volume. No replication,
-    so no failover. Not reachable from the internet.
+    clients. Single-node setup with persistence on a volume. Reachable from
+    your apps on your organization's network.
   category: database
   tags: [mariadb, mysql, sql, relational, database, oss]
   logo: ./logo.svg

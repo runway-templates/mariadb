@@ -3,7 +3,7 @@
 [MariaDB](https://mariadb.org) template for Runway. Relational database,
 community fork of MySQL, compatible with MySQL clients.
 
-Single instance with persistence on a volume. No replication, no failover.
+Single-node setup with persistence on a volume.
 
 > [!TIP]
 > Found a problem, or have an idea for this template?
