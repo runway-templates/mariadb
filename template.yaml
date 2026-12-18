@@ -25,9 +25,8 @@ inputs:
     default: "12.3"
     enum: ["12.3", "11.8", "11.4", "10.11"]
     description: |
-      MariaDB version. All are LTS lines; 12.3 is the current one. Upgrades
-      run on start (MARIADB_AUTO_UPGRADE). Downgrades are not supported —
-      do not lower this after deploy.
+      MariaDB version. Upgrades run on start (MARIADB_AUTO_UPGRADE).
+      Downgrades are not supported — do not lower this after deploy.
 
   database_name:
     type: string
